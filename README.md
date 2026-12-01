@@ -31,18 +31,18 @@
 
 ---
 
-### 👨‍💻 Executive Summary
+###  Executive Summary
 
 With **7+ years of hands-on production engineering**, I bridge the gap between distributed backend systems, high-conversion product design, and revenue-critical fintech infrastructure. As the Founder & Lead Engineer at **Sammyloaded Concepts**, I build and scale commercial SaaS platforms end-to-end — from database schemas and payment webhook pipelines to pixel-perfect design systems.
 
-- 🏗️ **Fintech & Webhook Architecture:** Engineering idempotent payment webhook listeners, automated dedicated virtual accounts, and multi-gateway reconciliation (Paystack, Korapay, Cryptomus, Monnify) with zero ledger discrepancies.
-- 📡 **High-Throughput API Aggregation:** Designing fault-tolerant proxy layers, real-time OTP/SMS polling engines, automated inventory fulfillment, and asynchronous job queues.
-- 🎨 **Design Engineering (UI/UX):** Translating complex Figma tokens into responsive, accessible interfaces (React 19, TypeScript, Tailwind CSS) featuring crisp visual hierarchy, balanced dark/light modes, and modern typography (*Nunito Sans*).
+-  **Fintech & Webhook Architecture:** Engineering idempotent payment webhook listeners, automated dedicated virtual accounts, and multi-gateway reconciliation (Paystack, Korapay, Cryptomus, Monnify) with zero ledger discrepancies.
+-  **High-Throughput API Aggregation:** Designing fault-tolerant proxy layers, real-time OTP/SMS polling engines, automated inventory fulfillment, and asynchronous job queues.
+-  **Design Engineering (UI/UX):** Translating complex Figma tokens into responsive, accessible interfaces (React 19, TypeScript, Tailwind CSS) featuring crisp visual hierarchy, balanced dark/light modes, and modern typography (*Nunito Sans*).
 - 📈 **Growth & Discovery Engineering:** Hardening web platforms with technical SEO architectures, JSON-LD schemas, dynamic OpenGraph cards, and GA4 conversion funnels from day zero.
 
 ---
 
-### 🚀 Featured Production Systems & SaaS Platforms
+###  Featured Production Systems & SaaS Platforms
 
 | Platform | Category | Live URL | Core Architecture & Engineering Highlights |
 | :--- | :--- | :--- | :--- |
@@ -60,7 +60,7 @@ With **7+ years of hands-on production engineering**, I bridge the gap between d
 <table>
   <tr>
     <td valign="top" width="33%">
-      <h4>🎨 Frontend & Design</h4>
+      <h4> Frontend & Design</h4>
       <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/JavaScript_ES6+-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" /><br/>
@@ -69,7 +69,7 @@ With **7+ years of hands-on production engineering**, I bridge the gap between d
       <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
     </td>
     <td valign="top" width="33%">
-      <h4>⚙️ Backend & Systems</h4>
+      <h4> Backend & Systems</h4>
       <img src="https://img.shields.io/badge/PHP_8+-777BB4?style=for-the-badge&logo=php&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/MySQL_/_PDO-005C84?style=for-the-badge&logo=mysql&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge&logo=fastapi&logoColor=009688" /><br/>
@@ -78,7 +78,7 @@ With **7+ years of hands-on production engineering**, I bridge the gap between d
       <img src="https://img.shields.io/badge/WordPress_Custom-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
     </td>
     <td valign="top" width="34%">
-      <h4>🚀 Infra, Payment & Growth</h4>
+      <h4> Infra, Payment & Growth</h4>
       <img src="https://img.shields.io/badge/Paystack_&_Korapay-09A5DB?style=for-the-badge&logo=stripe&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/Cryptomus_Webhooks-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/Linux_/_cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" /><br/>
@@ -91,7 +91,7 @@ With **7+ years of hands-on production engineering**, I bridge the gap between d
 
 ---
 
-### 🛡️ System Design & Architectural Principles
+###  System Design & Architectural Principles
 
 - **Zero-Loss Payment Pipelines:** Every webhook integration is architected with HMAC signature verification, strict replay protection, idempotent transaction tokens, and automated ledger balancing.
 - **Resilient Third-Party Integrations:** External provider APIs (telecom carriers, OTP providers, crypto feeds) operate behind custom proxy queues with circuit breakers, automated fallbacks, and real-time status monitors.
@@ -100,7 +100,7 @@ With **7+ years of hands-on production engineering**, I bridge the gap between d
 
 ---
 
-### 📊 GitHub Activity & Performance
+###  GitHub Activity & Performance
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=sammyloaded&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=1800" alt="Sammyloaded's GitHub Stats" />
@@ -116,20 +116,20 @@ With **7+ years of hands-on production engineering**, I bridge the gap between d
 ### ⚡ Beyond the Terminal
 
 When I'm not architecting SaaS backends, inspecting Figma tokens, or scaling high-throughput payment pipelines:
-- 🏒 **Captain & Defender (`#1`)** for the **White Wolves Hockey Club** in Ogun State.
-- 💡 **Mentor & Builder:** Advising emerging developers on production engineering, SaaS monetization, and systems scalability.
+-  **Captain & Defender (`#1`)** for the **White Wolves Hockey Club** in Ogun State.
+-  **Mentor & Builder:** Advising emerging developers on production engineering, SaaS monetization, and systems scalability.
 
 ---
 
-### 📫 Let's Build Something Scalable
+###  Let's Build Something Scalable
 
 I'm open to **Senior Full-Stack / Backend Engineering roles**, **SaaS Architecture Consulting**, and **Fintech / Payment Systems Integration**.
 
-- 🌐 **Portfolio:** [sammyloaded.dev](https://sammyloaded.dev)
-- 📧 **Email:** [sammyloadedcon@gmail.com](mailto:sammyloadedcon@gmail.com)
-- 💬 **WhatsApp:** [+234 701 536 7977](https://wa.me/2347015367977)
-- 💼 **LinkedIn:** [linkedin.com/in/sammyloaded48](https://www.linkedin.com/in/sammyloaded48)
-- 🐦 **X (Twitter):** [@sammyloaded48](https://x.com/sammyloaded48)
+-  **Portfolio:** [sammyloaded.dev](https://sammyloaded.dev)
+-  **Email:** [sammyloadedcon@gmail.com](mailto:sammyloadedcon@gmail.com)
+-  **WhatsApp:** [+234 701 536 7977](https://wa.me/2347015367977)
+-  **LinkedIn:** [linkedin.com/in/sammyloaded48](https://www.linkedin.com/in/sammyloaded48)
+-  **X (Twitter):** [@sammyloaded48](https://x.com/sammyloaded48)
 
 <div align="center">
   <br />
