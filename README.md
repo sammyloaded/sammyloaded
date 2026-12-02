@@ -46,6 +46,7 @@ With **7+ years of hands-on production engineering**, I bridge the gap between d
 
 | Platform | Category | Live URL | Core Architecture & Engineering Highlights |
 | :--- | :--- | :--- | :--- |
+| **PropertyHuntHub** | PropTech & Real Estate Marketplace | [propertyhunthub.com](https://propertyhunthub.com) | Full-stack verified real estate marketplace (React/TypeScript, PHP/MySQL) with Google Maps interactive search, KYC identity verification, automated image watermarking, Paystack subscription lifecycle, multi-role dashboards, and integrated support ticketing. |
 | **NitroVerify** | Virtual Numbers & OTP SaaS | [nitroverify.com](https://nitroverify.com) | Real-time SMS verification engine with sub-second OTP polling, automated multi-carrier aggregation, dedicated virtual account funding, and developer REST APIs. |
 | **ItrackPay** | Fintech & Multi-Asset Web Platform | [itrackpay.com](https://itrackpay.com) | Unified Web3 and fiat utility platform: automated VTU/utility bill payments, gift card exchange, and real-time multi-chain crypto tracking (BTC, ETH, USDT, SOL, TRX) with dynamic spread computation. |
 | **PadiLogs** | Digital Asset Marketplace SaaS | [padilogs.com](https://padilogs.com) | Instant automated digital asset fulfillment pipeline, multi-currency conversion, dedicated virtual bank accounts, crypto/card payment gateways, and concurrent session security. |
