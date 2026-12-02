@@ -102,6 +102,8 @@ With **7+ years of hands-on production engineering**, I bridge the gap between d
 
 ###  GitHub Activity & Performance
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=sammyloaded&theme=0)](https://git-wrapped.com/profiles/sammyloaded)
+
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=sammyloaded&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=1800" alt="Sammyloaded's GitHub Stats" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sammyloaded&layout=compact&theme=tokyonight&langs_count=6&hide_border=true&cache_seconds=1800" alt="Top Languages" />
